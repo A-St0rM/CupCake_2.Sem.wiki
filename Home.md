@@ -1,4 +1,4 @@
-Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne wiki indeholder detaljer om systemets funktionalitet, installation, teknologier, samt hvordan man bidrager til projektet.
+Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne wiki indeholder detaljer om systemets funktionalitet og dokumentation.
 
 ## Indhold
 - [Introduktion](#introduktion)
