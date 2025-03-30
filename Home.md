@@ -9,4 +9,5 @@ Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne w
 - [Teknologier og Arkitektur](#teknologier-og-arkitektur)
   - [Backend](#backend)
   - [Frontend](#frontend)
-  - [Database](#database)
+![CupcakeUML-ERD drawio](https://github.com/user-attachments/assets/ef3b618e-817d-4c25-9a16-1c912d19e941)
+
