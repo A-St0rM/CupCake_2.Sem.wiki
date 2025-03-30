@@ -5,6 +5,7 @@ Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne w
 - [Funktioner](#funktioner)
   - [For kunder](#for-kunder)
   - [For administratorer](#for-administratorer)
+## Dokumentation ERD og Domæne model 
 - [Teknologier og Arkitektur](#teknologier-og-arkitektur)
   - [Backend](#backend)
   - [Frontend](#frontend)
