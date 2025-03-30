@@ -11,5 +11,6 @@ Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne w
 
 __________
 ### Domain model
-![CupcakeUML-DomainModel drawio (1)](https://github.com/user-attachments/assets/98ed13e6-2716-4094-8992-eadbc2aeb5c1)
+![CupcakeUML-DomainModel drawio](https://github.com/user-attachments/assets/e621710f-67ec-44fc-9b4d-8095d3bcf9e5)
+
 
