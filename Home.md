@@ -17,5 +17,8 @@ ______
 ### Activity Diagram
 ![CupcakeUML-ActivityDiagram drawio](https://github.com/user-attachments/assets/9e3f3c16-0748-4de2-a06c-8ebbb867ab74)
 
+____
+### Navigation Diagram
 
+![navigationsdiagram](https://github.com/user-attachments/assets/c446b7d7-d5ce-4b88-bc8f-f2418600521d)
 
