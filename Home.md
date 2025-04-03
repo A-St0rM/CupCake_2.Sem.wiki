@@ -7,10 +7,15 @@ Velkommen til dokumentationen for **Olsker Cupcakes Bestillingssystem**. Denne w
   - [For administratorer](#for-administratorer)
 ## Dokumentation ERD og Domæne model 
 ### Entity Relational Diagram
-![CupcakeUML-ERD drawio](https://github.com/user-attachments/assets/ef3b618e-817d-4c25-9a16-1c912d19e941)
+
+![CupcakeUML-ERD-original drawio ](https://github.com/user-attachments/assets/f33aaaa1-ca7f-436c-b794-17f7beacabcc)
 
 __________
 ### Domain model
-![CupcakeUML-DomainModel drawio](https://github.com/user-attachments/assets/e621710f-67ec-44fc-9b4d-8095d3bcf9e5)
+![CupcakeUML-DomainModel drawio](https://github.com/user-attachments/assets/df6507f6-a892-409d-9b78-2e6bcb64797a)
+______
+### Activity Diagram
+![CupcakeUML-ActivityDiagram drawio](https://github.com/user-attachments/assets/9e3f3c16-0748-4de2-a06c-8ebbb867ab74)
+
 
 
